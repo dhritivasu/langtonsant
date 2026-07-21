@@ -14,6 +14,10 @@ Starting from an all-white grid, the ant's path goes through three phases:
 2. **~10,000 steps** — chaotic, seemingly random growth.
 3. **Indefinitely after that** — the ant settles into building a repeating diagonal "highway" that extends forever.
 
-<video src="animation1.mp4" controls width="500"></video>
+<video controls width="500">
+  <source src="animation1.mp4" type="video/mp4">
+</video>
 
-<video src="animation2.mp4" controls width="500"></video>
+<video controls width="500">
+  <source src="animation2.mp4" type="video/mp4">
+</video>
